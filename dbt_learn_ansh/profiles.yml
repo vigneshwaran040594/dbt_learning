@@ -1,0 +1,19 @@
+dbt_learn_ansh:
+  outputs:
+    dev:
+      catalog: dbt_dev_catalog
+      host: dbc-f5d6e4c1-df5e.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/605e4fa6e0bf16fc
+      schema: default
+      threads: 1
+      token: dapi6fa66f2466182ba9b8fa8eca39e54266
+      type: databricks
+    prod:
+      catalog: dbt_prod_catalog
+      host: dbc-f5d6e4c1-df5e.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/605e4fa6e0bf16fc
+      schema: default
+      threads: 1
+      token: dapi6fa66f2466182ba9b8fa8eca39e54266
+      type: databricks
+  target: dev
